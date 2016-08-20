@@ -1,3 +1,5 @@
+Caution: This page is deprecated. It is here for legacy reason.
+
 A custom flat-world type file looks like this:
 ````xml
 <CustomFlatWorldInfo>
