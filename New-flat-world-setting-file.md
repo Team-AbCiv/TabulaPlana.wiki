@@ -1,4 +1,5 @@
-Caution: This page is deprecated. It is here for legacy reason.
+Caution: This page is deprecated. It is here for legacy reason. Please don't use this page.
+------
 
 A custom flat-world type file looks like this:
 ````xml
